@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prayer Beads Across Religions</title>
+<style>
+:root{--ink:#252b28;--muted:#66716b;--paper:#fbfaf6;--card:#fff;--line:#e6e4dc;--green:#315b49;--sage:#e8efe8;--gold:#c69b52}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Georgia,serif}
+header{background:linear-gradient(135deg,#244b3b,#52745e);color:white;padding:62px 22px 48px;text-align:center}
+header .eyebrow{font:700 12px/1.4 Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#e8d6ae}
+h1{font-size:clamp(2.2rem,6vw,4.4rem);line-height:1.08;margin:14px auto;max-width:850px}
+header p{max-width:650px;margin:0 auto;color:#edf2ec;font-size:1.1rem}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:12px}
+nav a{font:700 13px Arial,sans-serif;color:var(--green);text-decoration:none;padding:8px 12px;border-radius:22px}
+nav a:hover{background:var(--sage)}
+main{max-width:1000px;margin:38px auto;padding:0 20px}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:0 auto 28px}
+button,.upload-label{border:0;border-radius:24px;padding:11px 18px;background:var(--green);color:white;font:700 13px Arial,sans-serif;cursor:pointer}
+button.secondary{background:#e9eee9;color:var(--green)}button:hover,.upload-label:hover{filter:brightness(.95)}
+.status{font:13px Arial,sans-serif;color:var(--muted);text-align:center;min-height:20px;margin:-16px 0 22px}
+section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,5vw,48px);margin:26px 0;box-shadow:0 8px 24px #24372a0a;scroll-margin-top:85px}
+.kicker{font:700 11px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9a7842}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:8px 0 18px;color:#284a3b}
+h3{font-size:1.2rem;color:#315b49;margin:24px 0 8px}
+p{margin:0 0 15px}.intro{font-size:1.1rem;color:#4c5a52}
+.editable{outline:0;border-radius:5px}.editing .editable{outline:1px dashed #b68b45;outline-offset:4px;background:#fffdf5}
+.edit-hint{display:none;font:12px Arial,sans-serif;color:#896a36;margin:8px 0}.editing .edit-hint{display:block}
+.media-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:20px 0}
+.media-card{border:1px dashed #c9cec6;border-radius:12px;overflow:hidden;background:#fafbf8;min-height:145px}
+.media-card img{display:block;width:100%;height:190px;object-fit:cover}
+.media-card .empty{height:145px;display:grid;place-items:center;text-align:center;padding:18px;color:#778179;font:13px Arial,sans-serif}
+.media-card figcaption{padding:9px 12px;font:12px/1.4 Arial,sans-serif;color:var(--muted)}
+.media-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.upload-label{display:inline-block;background:#e9eee9;color:var(--green)}
+input[type=file]{display:none}
+.small{font:12px Arial,sans-serif;color:var(--muted)}
+.callout{background:var(--sage);border-left:4px solid var(--green);padding:16px 18px;border-radius:0 10px 10px 0;margin:20px 0}
+footer{text-align:center;padding:38px 20px 55px;color:var(--muted);font:13px Arial,sans-serif}
+[contenteditable=true]:focus{outline:2px solid #c69b52;outline-offset:3px}
+@media(max-width:600px){nav{gap:0}nav a{padding:8px;font-size:12px}section{border-radius:12px}}
+@media print{nav,.toolbar,.media-tools,.edit-hint{display:none!important}body{background:white}section{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Religion • Devotion • Practice</div>
+  <h1>Prayer Beads Across Three Religions</h1>
+  <p>Exploring how Christianity, Islam, and Hinduism use beads in prayer, remembrance, and spiritual reflection.</p>
+</header>
+<nav aria-label="Main navigation">
+  <a href="#christianity">Christianity</a><a href="#islam">Islam</a><a href="#hinduism">Hinduism</a><a href="#comparison">Final comparison</a><a href="#sources">Works cited</a>
+</nav>
+<main id="main">
+  <div class="toolbar">
+    <button id="editToggle">✎ Edit website</button>
+    <button class="secondary" id="saveButton">Save changes</button>
+    <button class="secondary" id="resetButton">Reset text</button>
+    <button class="secondary" onclick="window.print()">Print / PDF</button>
+  </div>
+  <div class="status" id="status" aria-live="polite">Viewing mode · Select “Edit website” to change text and add photos.</div>
+
+  <section id="christianity" data-section="christianity">
+    <div class="kicker">01 / Christianity</div>
+    <h2 class="editable" data-key="christianity-title">The Rosary — Prayer and Reflection</h2>
+    <p class="intro editable" data-key="christianity-intro">In Christianity, prayer beads are especially associated with the Rosary in the Roman Catholic tradition. The beads guide a sequence of prayers and help people reflect on important events in the lives of Jesus and Mary.</p>
+    <h3>How it is used</h3>
+    <div class="editable" data-key="christianity-body">
+      <p>A traditional Rosary has five groups of ten small beads, called <strong>decades</strong>, as well as larger beads and a crucifix. Catholics commonly pray the Our Father, Hail Mary, and Glory Be while moving from bead to bead. Each decade is connected with a mystery: an event or theme from the lives of Jesus and Mary.</p>
+      <p>The four sets of mysteries are the Joyful, Luminous, Sorrowful, and Glorious Mysteries. They invite the person praying to think about events such as the birth of Jesus, his public ministry, his suffering, and his resurrection. The crucifix reminds Catholics of Jesus' sacrifice.</p>
+      <p>The Rosary is a devotional practice, not a replacement for worship of God. Its repetition is intended to support contemplation rather than become words said without thought. Mary is honoured as the mother of Jesus, and Catholics ask for her intercession, meaning that she pray for them.</p>
+    </div>
+    <div class="callout editable" data-key="christianity-meaning"><strong>Key terms:</strong> Rosary, decade, crucifix, Hail Mary, mysteries, intercession. The Rosary combines repeated prayer with reflection on the life of Christ.</div>
+    <div class="kicker">Images and media</div>
+    <p class="small">Add photos from your device. Add a caption or source credit underneath each image.</p>
+    <div class="media-grid" data-gallery="christianity"></div>
+    <div class="media-tools"><label class="upload-label">＋ Add images<input type="file" accept="image/*" multiple data-upload="christianity"></label></div>
+  </section>
+
+  <section id="islam" data-section="islam">
+    <div class="kicker">02 / Islam</div>
+    <h2 class="editable" data-key="islam-title">The Misbaha — Remembering Allah</h2>
+    <p class="intro editable" data-key="islam-intro">In Islam, prayer beads are often called a Misbaha, Tasbih, or Subhah. Many Muslims use them to count phrases of praise and remembrance of Allah, a practice known as dhikr.</p>
+    <h3>How it is used</h3>
+    <div class="editable" data-key="islam-body">
+      <p>A Misbaha commonly has 99 beads or 33 beads that can be counted in three rounds. The 99-bead form is associated with the 99 Beautiful Names of Allah. Beads may be made from wood, stone, glass, or other materials, and some strings include a marker bead or tassel.</p>
+      <p>During dhikr, a person may repeat phrases such as <em>SubhanAllah</em> (“Glory be to Allah”), <em>Alhamdulillah</em> (“Praise be to Allah”), and <em>Allahu Akbar</em> (“Allah is the Greatest”). A common practice is to repeat each phrase 33 times. Moving one bead at a time helps keep count and maintain focus.</p>
+      <p>Not every Muslim uses prayer beads. Some count on their fingers, and the beads are not a requirement for being Muslim. The central purpose is sincere remembrance of Allah, not owning a particular object.</p>
+    </div>
+    <div class="callout editable" data-key="islam-meaning"><strong>Key terms:</strong> Misbaha, Tasbih, dhikr, Allah, SubhanAllah, Alhamdulillah. The beads support remembrance, gratitude, and praise of the one God.</div>
+    <div class="kicker">Images and media</div>
+    <p class="small">Add photos from your device. Add a caption or source credit underneath each image.</p>
+    <div class="media-grid" data-gallery="islam"></div>
+    <div class="media-tools"><label class="upload-label">＋ Add images<input type="file" accept="image/*" multiple data-upload="islam"></label></div>
+  </section>
+
+  <section id="hinduism" data-section="hinduism">
+    <div class="kicker">03 / Hinduism</div>
+    <h2 class="editable" data-key="hinduism-title">The Japa Mala — Repeating Sacred Mantras</h2>
+    <p class="intro editable" data-key="hinduism-intro">In Hinduism, prayer beads are often called a Japa Mala or mala. They are used by many practitioners to count repetitions of mantras or divine names during prayer and meditation.</p>
+    <h3>How it is used</h3>
+    <div class="editable" data-key="hinduism-body">
+      <p>A traditional Japa Mala commonly contains 108 beads and one larger bead called the guru bead or meru. The larger bead marks the start and end of a round and is generally not counted as one of the 108 repetitions. Malas can be made from different materials, including Rudraksha seeds and Tulsi wood.</p>
+      <p>The practice of repeating a mantra is called <em>japa</em>. A practitioner moves one bead at a time while repeating a chosen mantra, such as “Om Namah Shivaya” or the Hare Krishna mantra. The mala helps keep count while the person focuses on the sound and meaning of the words.</p>
+      <p>The number 108 is considered sacred in many Hindu traditions, although explanations for its significance vary. Repeating mantras can support concentration, devotion, and spiritual discipline. In some Hindu traditions, these practices are connected to the wider spiritual goal of <em>moksha</em>, or liberation from the cycle of rebirth.</p>
+    </div>
+    <div class="callout editable" data-key="hinduism-meaning"><strong>Key terms:</strong> Japa Mala, japa, mantra, Rudraksha, Tulsi, guru bead, moksha. The mala helps practitioners focus on sacred words and spiritual practice.</div>
+    <div class="kicker">Images and media</div>
+    <p class="small">Add photos from your device. Add a caption or source credit underneath each image.</p>
+    <div class="media-grid" data-gallery="hinduism"></div>
+    <div class="media-tools"><label class="upload-label">＋ Add images<input type="file" accept="image/*" multiple data-upload="hinduism"></label></div>
+  </section>
+
+  <section id="comparison" data-section="comparison">
+    <div class="kicker">04 / Bringing it together</div>
+    <h2 class="editable" data-key="comparison-title">Three Religions, One Common Practice</h2>
+    <div class="editable" data-key="comparison-body">
+      <p>Christianity, Islam, and Hinduism all include traditions in which beads help people keep track of repeated prayers or sacred words. In each case, the beads can support concentration and make a regular devotional practice easier to follow. They show how a physical object can help connect everyday actions with religious beliefs.</p>
+      <p>There are important differences, however. The Catholic Rosary guides prayers and reflection on events in the lives of Jesus and Mary. The Misbaha is often used for dhikr, the remembrance and praise of Allah. The Hindu Japa Mala is used to count repetitions of mantras or divine names. Their prayers, teachings, and spiritual meanings are not interchangeable.</p>
+      <p>The bead arrangements also differ. A Rosary commonly has five decades of ten beads and a crucifix. A Misbaha often has 99 beads or 33 beads used in three rounds. A Japa Mala commonly has 108 beads and a guru bead. These patterns can carry meaning within their own traditions.</p>
+      <p>Researching these traditions shows that similar objects can serve different purposes depending on the beliefs of the people who use them. Prayer beads are not simply decorations or counters: they can represent devotion, remembrance, reflection, and discipline. At the same time, not every member of these religions uses beads, and practices vary between communities.</p>
+      <p>My main learning is that comparing religions requires looking at both similarities and differences. The shared use of beads does not mean the religions teach the same things. Instead, it shows that different traditions have developed their own ways to focus attention, express faith, and build spiritual habits.</p>
+    </div>
+    <div class="kicker">Comparison image</div>
+    <p class="small">Upload a photo or graphic showing the three bead traditions side by side.</p>
+    <div class="media-grid" data-gallery="comparison"></div>
+    <div class="media-tools"><label class="upload-label">＋ Add comparison image<input type="file" accept="image/*" multiple data-upload="comparison"></label></div>
+  </section>
+
+  <section id="sources" data-section="sources">
+    <div class="kicker">Research</div>
+    <h2 class="editable" data-key="sources-title">Works Cited</h2>
+    <div class="editable" data-key="sources-body">
+      <p>United States Conference of Catholic Bishops. “How to Pray the Rosary.” <em>USCCB</em>, https://www.usccb.org/how-to-pray-the-rosary.</p>
+      <p>John Paul II. <em>Rosarium Virginis Mariae: On the Most Holy Rosary</em>. The Holy See, 16 Oct. 2002, https://www.vatican.va/content/john-paul-ii/en/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html.</p>
+      <p>Manitoba Education and Training. <em>Islam: A Supplemental Resource for Grade 12 World of Religions: A Canadian Perspective</em>. https://www.edu.gov.mb.ca/k12/docs/support/world_religions/islam/foundational.pdf.</p>
+      <p>BAPS Swaminarayan Sanstha. <em>Hindu Rites and Rituals</em>. https://download.baps.org/Data/Sites/1/Media/DownloadableFile/ExamBooks/2025-09-08-Hindu%20RitesandRituals-web.pdf.</p>
+      <p><strong>Remember:</strong> Add a Works Cited entry for every image, video, or other source you actually use. Verify publication details and access dates before submitting.</p>
+    </div>
+  </section>
+</main>
+<footer>Prayer Beads Across Three Religions · A student research website<br>Use “Edit website” to personalize the writing and upload your own images.</footer>
+
+<script>
+const DB_NAME='prayer-beads-site-db', STORE='images', TEXT_KEY='prayerBeadsSiteTextV1';
+let db, editing=false;
+const statusEl=document.getElementById('status');
+function say(msg){statusEl.textContent=msg}
+function openDB(){return new Promise((resolve,reject)=>{const req=indexedDB.open(DB_NAME,1);req.onupgradeneeded=()=>req.result.createObjectStore(STORE,{keyPath:'id',autoIncrement:true});req.onsuccess=()=>{db=req.result;resolve(db)};req.onerror=()=>reject(req.error)})}
+function tx(mode='readonly'){return db.transaction(STORE,mode).objectStore(STORE)}
+function getAllImages(){return new Promise((resolve,reject)=>{const r=tx().getAll();r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
+function saveImage(record){return new Promise((resolve,reject)=>{const r=tx('readwrite').add(record);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
+function deleteImage(id){return new Promise((resolve,reject)=>{const r=tx('readwrite').delete(id);r.onsuccess=resolve;r.onerror=()=>reject(r.error)})}
+function saveText(){const data={};document.querySelectorAll('[data-key]').forEach(el=>data[el.dataset.key]=el.innerHTML);localStorage.setItem(TEXT_KEY,JSON.stringify(data))}
+function loadText(){try{const data=JSON.parse(localStorage.getItem(TEXT_KEY)||'{}');document.querySelectorAll('[data-key]').forEach(el=>{if(data[el.dataset.key])el.innerHTML=data[el.dataset.key]})}catch(e){}}
+function toggleEdit(){editing=!editing;document.body.classList.toggle('editing',editing);document.querySelectorAll('.editable').forEach(el=>el.contentEditable=editing?'true':'false');document.getElementById('editToggle').textContent=editing?'✓ Finish editing':'✎ Edit website';say(editing?'Edit mode is on. Click text to change it.':'Viewing mode. Your text is saved in this browser.');}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+async function renderGallery(){const records=await getAllImages();document.querySelectorAll('[data-gallery]').forEach(g=>{g.innerHTML='';const items=records.filter(x=>x.section===g.dataset.gallery);if(!items.length){const d=document.createElement('div');d.className='media-card';d.innerHTML='<div class="empty">Your images will appear here.<br>Choose “Add images” below.</div>';g.append(d);return}items.forEach(item=>{const card=document.createElement('figure');card.className='media-card';const img=document.createElement('img');img.src=URL.createObjectURL(item.blob);img.alt=item.name||'Uploaded image';const cap=document.createElement('figcaption');cap.contentEditable=editing;cap.textContent=item.caption||item.name||'Add an image caption and source credit';cap.addEventListener('blur',async()=>{item.caption=cap.textContent;await deleteImage(item.id);delete item.id;await saveImage(item)});const remove=document.createElement('button');remove.className='secondary';remove.textContent='Remove image';remove.style.margin='0 10px 10px';remove.onclick=async()=>{await deleteImage(item.id);renderGallery();say('Image removed.')};card.append(img,cap,remove);g.append(card)})})}
+document.getElementById('editToggle').onclick=toggleEdit;
+document.getElementById('saveButton').onclick=()=>{saveText();say('Text saved in this browser.');};
+document.getElementById('resetButton').onclick=()=>{if(confirm('Reset the written sections to the original sample text? Uploaded images will stay.')){localStorage.removeItem(TEXT_KEY);location.reload()}};
+document.querySelectorAll('[data-upload]').forEach(input=>input.addEventListener('change',async e=>{const section=e.target.dataset.upload;for(const file of e.target.files){if(!file.type.startsWith('image/'))continue;if(file.size>8*1024*1024){say(file.name+' is over 8 MB. Please choose a smaller image.');continue}await saveImage({section,name:file.name,caption:'',blob:file})}e.target.value='';await renderGallery();say('Image added. Add a caption and source credit below it.')}));
+document.addEventListener('input',e=>{if(e.target.matches('[data-key]'))say('Unsaved text changes. Select “Save changes” when finished.')});
+(async()=>{loadText();try{await openDB();await renderGallery()}catch(e){say('Your browser may not support local image storage. Try a recent version of Chrome or Edge.')}})();
+</script>
+</body>
+</html>
